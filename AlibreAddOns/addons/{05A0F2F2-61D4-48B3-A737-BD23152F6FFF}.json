@@ -66,6 +66,17 @@
       "packageUrl": "packages/GearsAddOn-1.1.0.alibreaddon",
       "sha256": "077a2a315631a349f2a1769c61ceaad7dd983db6368693b62e76ff9336f93c9f",
       "size": 2934189
+    },
+    {
+      "version": "1.2.0",
+      "released": "2026-12-02",
+      "kind": "integrated",
+      "dllType": "managed",
+      "arch": "x64",
+      "minAlibreBuild": 29100,
+      "packageUrl": "packages/GearsAddOn-1.2.0.alibreaddon",
+      "sha256": "7852ab20b81c88b4dc66f396e485d9b051f1824841740f0601c278550b06e276",
+      "size": 2941554
     }
   ]
 }
