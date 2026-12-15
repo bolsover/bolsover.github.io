@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generated": "2026-12-02T15:50:45Z",
+  "generated": "2026-12-15T15:17:07Z",
   "addons": [
     {
       "id": "{320B6FCE-3A12-4E64-8149-DF167B553713}",
@@ -73,6 +73,15 @@
       "latestVersion": "1.5.0",
       "workspaces": ["Part"],
       "manifestUrl": "addons/{925B370F-9858-4416-A7D9-1DD8FAAC16A0}.json"
+    },
+    {
+      "id": "{6C1169CB-3581-494E-AC4D-C367690039CE}",
+      "name": "Sketch Plane Finder",
+      "publisher": "David Bolsover",
+      "summary": "Find the Plane or Face for the selected Sketch",
+      "latestVersion": "1.0.0",
+      "workspaces": ["Part"],
+      "manifestUrl": "addons/{6C1169CB-3581-494E-AC4D-C367690039CE}.json"
     }
   ]
 }

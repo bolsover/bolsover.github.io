@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "{6C1169CB-3581-494E-AC4D-C367690039CE}",
+  "name": "Sketch Plane Finder",
+  "folderName": "SketchPlaneFinder",
+  "publisher": {
+    "name": "David Bolsover"
+  },
+  "description": "Find the Plane or Face for the selected Sketch",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "released": "2026-12-15",
+      "kind": "integrated",
+      "dllType": "managed",
+      "arch": "x64",
+      "minAlibreBuild": 27000,
+      "packageUrl": "packages/SketchPlaneFinder-1.0.0.alibreaddon",
+      "sha256": "da271414087dadb63ab06b86ad2893c22004126939abbe8be96bf72f9925a4d1",
+      "size": 25001
+    }
+  ]
+}
