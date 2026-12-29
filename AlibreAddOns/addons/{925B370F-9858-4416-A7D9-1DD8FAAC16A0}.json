@@ -20,6 +20,17 @@
       "packageUrl": "packages/AlibreAddOnManager-1.5.0.alibreaddon",
       "sha256": "1c76e3c6fbe4ab909178e5c4184a4a2e5a07d6b4be33e73b8706d3f5ebc1c6a5",
       "size": 834924
+    },
+    {
+      "version": "1.6.0",
+      "released": "2026-12-29",
+      "kind": "integrated",
+      "dllType": "managed",
+      "arch": "x64",
+      "minAlibreBuild": 29000,
+      "packageUrl": "packages/AlibreAddOnManager-1.6.0.alibreaddon",
+      "sha256": "6f786bacbb6200077da31ee845b45087d1a0c273a144c64988079af0e145973f",
+      "size": 837944
     }
   ]
 }
